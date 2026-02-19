@@ -1,0 +1,18 @@
+az webapp start \
+  --resource-group rg-fastapi-free \
+  --name fastapi-leoguilhon-teste-2602
+
+az webapp stop \
+  --resource-group rg-fastapi-free \
+  --name fastapi-leoguilhon-teste-2602
+
+az webapp restart \
+  --resource-group rg-fastapi-free \
+  --name fastapi-leoguilhon-teste-2602
+
+az webapp show \
+  --resource-group rg-fastapi-free \
+  --name fastapi-leoguilhon-teste-2602 \
+  --query state \
+  -o tsv
+
